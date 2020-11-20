@@ -7,7 +7,7 @@ Welcome to the ldapcherry wiki!
 ```
 apk update
 apk add python3 python3-dev  build-base openldap-dev git
-py3-setuptools
+
 git clone https://github.com/kakwa/ldapcherry && cd ldapcherry
 
 export SYSCONFDIR=/etc && export DATAROOTDIR=/usr/share/
