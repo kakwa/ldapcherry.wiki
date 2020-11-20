@@ -29,16 +29,16 @@ Paste this in :
 
 `#!/sbin/openrc-run
 command="/usr/bin/ldapcherryd"
-supervisor="supervise-daemon"
+supervisor="supervise-daemon" 
 command_background="true"
-command_args="-c /etc/ldapcherry/ldapcherry.ini -D"
-pidfile=/var/run/ldapcherry.pid
-name="LDAP Cherry Daemon"
+command_args="-c /etc/ldapcherry/ldapcherry.ini -D" 
+pidfile=/var/run/ldapcherry.pid 
+name="LDAP Cherry Daemon" 
 description="LDAP Cherry is so cool"`
 
 Make it executable : 
 
-`chmod +x /etc/init.d/ldapcherry`
+```chmod +x /etc/init.d/ldapcherry```
 
 You're done :) 
 
